@@ -1,4 +1,6 @@
 # UAEU 2076 — AI-Generated Future Vision
+<img width="598" height="319" alt="image" src="https://github.com/user-attachments/assets/e976f241-f9cd-4fed-ba35-2b93295e2d31" />
+
 
 A 62-second generative AI video created for an Artificial Intelligence course. It imagines what United Arab Emirates University (UAEU) could look like 50 years in the future, exploring how technology might transform campus life, learning and research.
 
